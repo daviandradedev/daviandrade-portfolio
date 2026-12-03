@@ -369,8 +369,8 @@ export const portfolioSeed: PortfolioDocument = {
       category: "projects",
       title: pair("daviandrade.dev UI", "daviandrade.dev UI"),
       body: pair(
-        "Published npm package (@daviandrade/ui) in React 19 + TypeScript with a public Storybook standardizing navigation, liquid-glass mobile menus, theming, i18n, and WCAG 2.2 AA system pages across all 6 ecosystem apps.",
-        "Pacote publicado no npm (@daviandrade/ui) em React 19 + TypeScript com Storybook público, padronizando navegação, menu mobile liquid glass, temas, i18n e páginas de sistema WCAG 2.2 AA nos 6 apps do ecossistema.",
+        "Published npm package (@daviandrade/ui) in React 19 + TypeScript with a public Storybook standardizing navigation, liquid-glass mobile menus, modals, animated alerts, theming, i18n, and WCAG 2.2 AA system pages across all 7 ecosystem apps.",
+        "Pacote publicado no npm (@daviandrade/ui) em React 19 + TypeScript com Storybook público, padronizando navegação, menu mobile liquid glass, modais, alertas animados, temas, i18n e páginas de sistema WCAG 2.2 AA nos 7 apps do ecossistema.",
       ),
       href: "https://ui.daviandrade.dev",
       internal: false,
@@ -428,6 +428,40 @@ export const portfolioSeed: PortfolioDocument = {
           alt: pair(
             "Riteflow sprint evidence and Scrum ceremonies dashboard",
             "Interface do Riteflow para evidências de sprint e cerimônias Scrum",
+          ),
+        },
+      ],
+    },
+    {
+      id: "clearsplit",
+      category: "projects",
+      title: pair("ClearSplit", "ClearSplit"),
+      body: pair(
+        "Group bill splitting and non-custodial Pix settlement built on a double-entry SHA-256 hash-chained ledger, idempotency keys, static BCB Pix QR codes, cash tracking, and PNG/PDF receipt export.",
+        "Divisão de contas em grupo e acerto Pix não custodial construído sobre livro-razão de partidas dobradas em SHA-256, chaves de idempotência, QR Code Pix estático (BCB), registro em espécie e extrato exportável em PNG/PDF.",
+      ),
+      href: "https://clearsplit.daviandrade.dev",
+      internal: false,
+      ongoing: false,
+      cover: "/media/projects/clearsplit/screenshot.png",
+      coverAlt: pair(
+        "ClearSplit group bill splitting interface with pending Pix breakdown and exportable receipt",
+        "Interface do ClearSplit para divisão de contas em grupo, Pix pendentes e extrato exportável",
+      ),
+      accent: "linear-gradient(135deg, #ca8a04 0%, #eab308 100%)",
+      highlights: [
+        pair("Fintech Ledger", "Livro-razão"),
+        pair("Pix QR Code", "QR Code Pix"),
+        pair("Next.js", "Next.js"),
+        pair("LGPD", "LGPD"),
+      ],
+      media: [
+        {
+          type: "image",
+          src: "/media/projects/clearsplit/screenshot.png",
+          alt: pair(
+            "ClearSplit group bill splitting interface with pending Pix breakdown and exportable receipt",
+            "Interface do ClearSplit para divisão de contas em grupo, Pix pendentes e extrato exportável",
           ),
         },
       ],
