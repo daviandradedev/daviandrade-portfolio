@@ -28,6 +28,7 @@ describe("portfolio document", () => {
     expect(ids("projects", "en")).toEqual([
       "asebili-instructor",
       "asebili-student",
+      "clearsplit",
       "auth-hub",
       "daviandrade-ui",
       "riteflow",
@@ -37,6 +38,7 @@ describe("portfolio document", () => {
     expect(ids("projects", "pt")).toEqual([
       "asebili-instructor",
       "asebili-student",
+      "clearsplit",
       "auth-hub",
       "daviandrade-ui",
       "work-schedule",
